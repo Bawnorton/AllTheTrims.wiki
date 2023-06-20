@@ -8,7 +8,7 @@ The `allthetrims.json` config file will have the option to ignore the whitelist,
 #### Data:
 The items which are whitelisted will be defined in the whitelist tag located at [`data/allthetrims/tags/items/whitelist.json`](https://github.com/Benjamin-Norton/AllTheTrims/blob/main/src/main/resources/data/allthetrims/tags/items/whitelist.json).
 
-The whitelist uses item ids, so to whitelist stone, for example, the tag should look like this:
+For example, to whitelist stone, the tag should look like this:
 ```
 {
   "replace": false,
