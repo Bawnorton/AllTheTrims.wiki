@@ -1,6 +1,6 @@
 # Whitelisting
 ### For Modpack Developers
-#### All The Trims has a tag-driven whitelisting system built in to allow some customisation.
+All The Trims has a tag-driven whitelisting system built in to allow some customisation.
 
 #### Config:
 The `allthetrims.json` config file will have the option to ignore the whitelist, this is defaulted to `true`, however, if the modpack developer would like to instead use a whitelisting system where only certain items can be used as materials, set this to `false`. 
