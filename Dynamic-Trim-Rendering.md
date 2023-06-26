@@ -38,6 +38,7 @@ ArmorRenderer renderer = (matrices, vertexConsumer, stack, entity, slot, light, 
     ...
     ArmorTrim.getTrim(entity.getWorld().getRegistryManager(), stack).ifPresent(trim -> {
         if(FabricLoader.getInstance().isModLoaded("allthetrims") {
+            // don't call directly, reference via some compat class to prevent `NoClassDefFoundError` in prod
             DynamicTrimRenderer.renderTrim(armorMaterial, matrices, vertexConsumer, light, trim, model, slot == EquipmentSlot.LEGS)
         } else {
             // render the trim normally
