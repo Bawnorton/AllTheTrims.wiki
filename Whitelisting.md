@@ -1,4 +1,3 @@
-# Whitelisting
 ### For Modpack Developers
 All The Trims has a tag-driven whitelisting system built in to allow some customisation.
 
