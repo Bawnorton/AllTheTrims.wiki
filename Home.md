@@ -1,5 +1,3 @@
-# Wiki
-
 ## For Mod Devs who want to make their fabric armour renderer compatible:
 - ### See the [DynamicTrimRenderer Page]()
 
