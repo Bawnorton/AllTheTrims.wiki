@@ -1,1 +1,48 @@
-### For Mod Developers
+## For Mod Developers
+All The Trims uses a Dynamic Trim Renderer to render any armour trim (including vanilla or trims implemented by other mods/datapacks)
+
+If your armour does not use the Fabric Armour Rendering API then it is already compatible with this mod and you can stop reading, however, if your armour does use it, then you will need to add support for this mod.
+<br>
+<br>
+### Gradle:
+```gradle
+repositories {
+    exclusiveContent {
+        forRepository {
+            maven {
+                name = "Modrinth"
+                url = "https://api.modrinth.com/maven"
+            }
+        }
+        filter {
+            includeGroup "maven.modrinth"
+        }
+    }
+}
+```
+```gradle
+dependencies {
+    modImplementation("maven.modrinth:allthetrims:<version>")
+}
+```
+You can find the most recent version [here](https://modrinth.com/mod/allthetrims/version)
+<br>
+<br>
+### Rendering:
+Inside your armour render you will need to use the `DynamicTrimRenderer` to render the trim as AllTheTrims splits every trim texture in 8 to allow for dynamic palettes.
+
+Here is an example implementation:
+```java
+ArmorRenderer renderer = (matrices, vertexConsumer, stack, entity, slot, light, original) -> {
+    ...
+    ArmorTrim.getTrim(entity.getWorld().getRegistryManager(), stack).ifPresent(trim -> {
+        if(FabricLoader.getInstance().isModLoaded("allthetrims") {
+            DynamicTrimRenderer.renderTrim(armorMaterial, matrices, vertexConsumer, light, trim, model, slot == EquipmentSlot.LEGS)
+        } else {
+            // render the trim normally
+        }
+    })
+    ...
+}
+```
+And that is it, as long as your model has the same resolution as the vanilla armour models, your armour trims will render correctly. 
