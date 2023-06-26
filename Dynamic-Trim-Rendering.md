@@ -25,7 +25,8 @@ dependencies {
     modImplementation("maven.modrinth:allthetrims:<version>")
 }
 ```
-You can find the most recent version [here](https://modrinth.com/mod/allthetrims/version)
+You can find the most recent version [here](https://modrinth.com/mod/allthetrims/version).
+Only versions >=2.1.3 will support this.
 <br>
 <br>
 ### Rendering:
