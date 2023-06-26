@@ -46,4 +46,6 @@ ArmorRenderer renderer = (matrices, vertexConsumer, stack, entity, slot, light, 
     ...
 }
 ```
+Or if you don't want to bother with your own trim renderer you can omit the check for the mod and depend on AllTheTrims in your `fabric.mod.json`
+
 And that is it, as long as your model has the same resolution as the vanilla armour models, your armour trims will render correctly. 
