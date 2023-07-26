@@ -30,7 +30,7 @@ You can find the most recent version [here](https://modrinth.com/mod/allthetrims
 <br>
 <br>
 ### Rendering:
-Inside your armour render you will need to use the `DynamicTrimRenderer` to render the trim as All The Trims splits every trim texture in 8 to allow for dynamic palettes.
+Inside your armour render you will need to use the `DynamicTrimRenderer` to render the trim as All The Trims splits the dynamic trim texture in 8 to allow for dynamic palettes.
 
 Here is an example implementation:
 ```java
