@@ -1,7 +1,7 @@
 ## For Mod Developers
 All The Trims uses a Dynamic Trim Renderer to render any armour trim (including vanilla or trims implemented by other mods/datapacks)
 
-If your armour does not use the Fabric Armour Rendering API then it is already compatible with this mod and you can stop reading, however, if your armour does use it, then you will need to add support for this mod.
+If your armour does not use the Fabric Armour Rendering API then it is already compatible with this mod and you can stop reading, however, if your armour does use it, or any other custom armour renderer, then you will need to add support for this mod.
 <br>
 <br>
 ### Gradle:
@@ -32,7 +32,7 @@ You can find the most recent version [here](https://modrinth.com/mod/allthetrims
 ### Rendering:
 Inside your armour render you will need to use the `DynamicTrimRenderer` to render the trim as All The Trims splits the dynamic trim texture in 8 to allow for dynamic palettes.
 
-Here is an example implementation:
+Here is an example implementation with Fabric's Armour Renderer:
 ```java
 ArmorRenderer renderer = (matrices, vertexConsumer, stack, entity, slot, light, original) -> {
     ...
